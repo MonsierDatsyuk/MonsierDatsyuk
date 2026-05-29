@@ -19,4 +19,4 @@ I write in C-like programming languages. My goal is to become a systems engineer
 <img src="https://github.com/MonsierDatsyuk/MonsierDatsyuk/blob/main/ico/VSCode.ico" height="40" style="vertical-align:down; margin:4px" alt="Visual Studio Code">
 </p>
 
-<a href="https://github.com/MonsierDatsyuk/MonsierDatsyuk" alt="https://github.com/MonsierDatsyuk/MonsierDatsyuk"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=blackcater&color=000000"></a>
+<a href="https://github.com/MonsierDatsyuk/MonsierDatsyuk" alt="https://github.com/MonsierDatsyuk/MonsierDatsyuk"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=MonsierDatsyuk&color=000000"></a>
