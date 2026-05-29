@@ -7,7 +7,7 @@ I write in C-like programming languages. My goal is to become a systems engineer
 
 ## ⛳️ My actions Projects
 
-- <a href='https://github.com/MonsierDatsyuk/WinMagicBattery' target='_blank'>WinMagicBattery</a> - 2026-05-29
+- <a href='https://github.com/MonsierDatsyuk/WinMagicBattery' target='_blank'>WinMagicBattery</a>
   <br/>
   
 **Languages and Tools:**
