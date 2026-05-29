@@ -16,10 +16,10 @@ I write in C-like programming languages. My goal is to become a systems engineer
 **Languages and Tools:**
 
 <p>
-<img src="https://github.com/blackcater/blackcater/raw/main/images/logo-javascript.svg" height="40" style="vertical-align:down; margin:4px" alt="javascript">
-<img src="https://github.com/blackcater/blackcater/raw/main/images/logo-typescript.svg" height="40" style="vertical-align:down; margin:4px" alt="typescript">
-<img src="https://github.com/blackcater/blackcater/raw/main/images/logo-nodejs.svg" height="40" style="vertical-align:down; margin:4px" alt="nodejs">
-<img src="https://github.com/blackcater/blackcater/raw/main/images/logo-golang.svg" height="40" style="vertical-align:down; margin:4px" alt="golang">
+<img src="https://github.com/MonsierDatsyuk/MonsierDatsyuk/blob/main/ico/C%23.ico" height="40" style="vertical-align:down; margin:4px" alt="C#">
+<img src="https://github.com/MonsierDatsyuk/MonsierDatsyuk/blob/main/ico/C%2B%2B.ico" height="40" style="vertical-align:down; margin:4px" alt="C++">
+<img src="https://github.com/MonsierDatsyuk/MonsierDatsyuk/blob/main/ico/VS.ico" height="40" style="vertical-align:down; margin:4px" alt="Visual Studio">
+<img src="https://github.com/MonsierDatsyuk/MonsierDatsyuk/blob/main/ico/VSCode.ico" height="40" style="vertical-align:down; margin:4px" alt="Visual Studio Code">
 </p>
 
 <!-- badge_plugin_start -->
