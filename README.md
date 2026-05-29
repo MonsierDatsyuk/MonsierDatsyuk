@@ -3,7 +3,7 @@
 <br />
 <br />
 
-Hi, Monsier Datsyuk, I write in C-like programming languages. My goal is to become a systems engineer.
+I write in C-like programming languages. My goal is to become a systems engineer.
 
 ## ⛳️ My actions Projects
 
